@@ -30,7 +30,7 @@
     "typescript": "~5.9.3"
   },
   "dependencies": {
-    "aws-cdk-lib": "^2.262.0",
+    "aws-cdk-lib": "^2.280.0",
     "cdk-nag": "^3.0.1",
     "constructs": "^10.7.0",
     "js-yaml": "^4.1.1",
